@@ -1,37 +1,78 @@
-/* Steg 3: Grundläggande färger och text */
-body {
-    background-color: #f4f6f8;
-    color: #222222;
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.5;
-    margin: 0;
-    padding: 1rem;
+/* 1. CSS-variabler: samlar färger och avstånd på ett ställe */
+:root {
+    --bakgrund: #f4f6f8;
+    --textfarg: #222222;
+    --accentfarg: #254a73;
+    --kortbakgrund: #ffffff;
+  
+    --avstand-litet: 0.5rem;
+    --avstand-mellan: 1rem;
+    --avstand-stort: 2rem;
   }
   
-  /* Steg 4: Elementselektorer */
+  /* 2. Grunden */
+  body {
+    background-color: var(--bakgrund);
+    color: var(--textfarg);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6; /* Luftigare rader gör texten lättare att läsa */
+    margin: 0;
+    padding: var(--avstand-mellan);
+  }
+  
+  /* 3. Typografi och rubriker */
+  h1, h2, h3 {
+    color: var(--accentfarg);
+  }
+  
   h1 {
-    color: darkslateblue;
+    font-size: 2.5rem;
+    font-weight: 700;
   }
   
   h2 {
-    color: #444;
+    font-size: 1.75rem;
   }
   
   p {
-    font-size: 1rem;
+    max-width: 65ch; /* Begränsar radlängden till ca 65 tecken för bättre läsbarhet */
   }
   
-  /* Klass-selektor (vinner över p eftersom en klass är mer specifik) */
   .intro {
     font-size: 1.2rem;
     font-weight: bold;
-    color: darkblue;
   }
   
-  /* Steg 5: Boxmodellen på projektkorten */
+  /* 4. Konsekventa avstånd */
+  header {
+    padding-bottom: var(--avstand-stort);
+  }
+  
+  section {
+    margin-bottom: 3rem;
+  }
+  
+  /* 5. Projektkorten med variabler och rundade hörn */
   .projektkort {
-    background-color: #ffffff;
-    padding: 1rem;          /* Luft INUTI kortet */
-    margin-bottom: 1rem;    /* Luft UTANFÖR kortet */
-    border: 1px solid #ccc; /* Tunn grå ram */
+    background-color: var(--kortbakgrund);
+    padding: 1.5rem;
+    margin-bottom: var(--avstand-mellan);
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+  
+  /* 6. Länkar och tangentbordsfokus (Tillgänglighet) */
+  a {
+    color: var(--accentfarg);
+    text-decoration: underline;
+  }
+  
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
+  
+  a:focus-visible {
+    outline: 3px solid var(--accentfarg);
+    outline-offset: 3px;
   }
