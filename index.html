@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Om oss – Team Webbstudio (Abshir, Osman &amp; Wilhelm)</title>
+    <title>Om oss – Abshir, Osman &amp; Wilhelm</title>
     <meta name="description"
-        content="Gemensam digital portfolio för utvecklingsteamet Abshir, Osman och Wilhelm – webbutveckling med fokus på semantisk HTML, BEM, tillgänglighet och responsiv CSS.">
+        content="Gemensam digital portfolio för utvecklingsteamet Abshir Barre, Osman Osoble och Wilhelm Hertzman Kers – webbutveckling med semantisk HTML, BEM, Flexbox, CSS Grid och responsiv design.">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -17,7 +17,8 @@
             <nav class="main-nav" aria-label="Huvudmeny">
                 <ul class="main-nav__list">
                     <li class="main-nav__item">
-                        <a class="main-nav__link main-nav__link--active" href="index.html" aria-current="page">Om oss</a>
+                        <a class="main-nav__link main-nav__link--active" href="index.html" aria-current="page">Om
+                            oss</a>
                     </li>
                     <li class="main-nav__item">
                         <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
@@ -42,40 +43,62 @@
     <main class="main-content container">
         <section class="about-section" aria-labelledby="about-heading">
             <h1 id="about-heading" class="about-section__title">Om oss – Team Webbstudio</h1>
+
             <p class="about-section__intro">
-                Hej! Vi är <strong>Abshir, Osman och Wilhelm</strong> – tre systemutvecklarstudenter som tillsammans bygger strukturerade, tillgängliga och responsiva webbapplikationer med modern HTML, CSS och JavaScript.
+                Välkommen till vår gemensamma portfolio! Vi är ett utvecklingsteam bestående av Abshir Barre, Osman
+                Osoble och Wilhelm Hertzman Kers som bygger strukturerade, tillgängliga och responsiva webbplatser med
+                modern HTML5 och CSS3.
             </p>
             <p class="about-section__goal">
-                Vårt gemensamma mål är att skapa hållbar frontend-arkitektur enligt BEM, god tillgänglighet enligt WCAG samt att arbeta agilt i team med Git och Kanban.
+                Vi samarbetar agilt med Git, Kanban och skalbar CSS-arkitektur enligt BEM för att skapa användarvänliga
+                gränssnitt med tydlig visuell hierarki och god tillgänglighet.
             </p>
 
             <div class="team-grid">
-                <article class="team-card" aria-labelledby="member-abshir">
-                    <h2 id="member-abshir" class="team-card__name">Abshir</h2>
+                <article class="team-card">
+                    <figure class="team-card__figure">
+                        <img class="team-card__image" src="images/abshir.jpg" alt="Porträttbild på Abshir Barre"
+                            width="400" height="300">
+                        <figcaption class="team-card__caption">AI-genererad porträttbild</figcaption>
+                    </figure>
+                    <h2 class="team-card__name">Abshir Barre</h2>
                     <p class="team-card__role">Layout &amp; CSS-arkitektur</p>
                     <p class="team-card__bio">
-                        Ansvarar för sidstruktur med Flexbox och CSS Grid, Mobile First-design samt skalbar namngivning enligt BEM.
+                        Fokuserar på responsiv sidlayout med Flexbox och CSS Grid, Mobile First-design samt konsekvent
+                        BEM-namngivning i koden.
                     </p>
                 </article>
 
-                <article class="team-card" aria-labelledby="member-osman">
-                    <h2 id="member-osman" class="team-card__name">Osman</h2>
+                <article class="team-card">
+                    <figure class="team-card__figure">
+                        <img class="team-card__image" src="images/osman.jpg" alt="Porträttbild på Osman Osoble"
+                            width="400" height="300">
+                        <figcaption class="team-card__caption">AI-genererad porträttbild</figcaption>
+                    </figure>
+                    <h2 class="team-card__name">Osman Osoble</h2>
                     <p class="team-card__role">Visuell design &amp; Tillgänglighet</p>
                     <p class="team-card__bio">
-                        Fokuserar på färgpalett, kontrast, responsiv typografi med clamp(), bildhantering samt systematiska tester i DevTools.
+                        Ansvarar för färgpalett med CSS-variabler, kontrast, flytande typografi, bildhantering och
+                        tester i DevTools.
                     </p>
                 </article>
 
-                <article class="team-card" aria-labelledby="member-wilhelm">
-                    <h2 id="member-wilhelm" class="team-card__name">Wilhelm</h2>
-                    <p class="team-card__role">Semantisk HTML, Formulär &amp; Git</p>
+                <article class="team-card">
+                    <figure class="team-card__figure">
+                        <img class="team-card__image" src="images/wilhelm.jpg"
+                            alt="Porträttbild på Wilhelm Hertzman Kers" width="400" height="300">
+                        <figcaption class="team-card__caption">AI-genererad porträttbild</figcaption>
+                    </figure>
+                    <h2 class="team-card__name">Wilhelm Hertzman Kers</h2>
+                    <p class="team-card__role">Semantisk HTML &amp; Kvalitetssäkring</p>
                     <p class="team-card__bio">
-                        Arbetar med semantiska HTML5-element, tillgängliga formulär, interaktivitet och versionshantering i Git.
+                        Arbetar med semantisk HTML5-struktur, tillgängliga formulär, versionshantering i Git samt
+                        granskning på olika skärmstorlekar.
                     </p>
                 </article>
             </div>
 
-            <!-- JS: Visar eller döljer extra bakgrundsinformation om teamet vid klick -->
+            <!-- JS: Visar eller döljer extra bakgrundsinformation om teamet när användaren klickar på knappen -->
             <button type="button" class="about-section__button" data-js-action="toggle-bio" data-info="extra-info">
                 Läs mer om vårt arbetssätt
             </button>
@@ -85,7 +108,8 @@
 
     <footer class="site-footer">
         <div class="container">
-            <p class="site-footer__text">&copy; 2026 Abshir, Osman &amp; Wilhelm. Byggd med semantisk HTML, BEM, Flexbox och CSS Grid.</p>
+            <p class="site-footer__text">&copy; 2026 Abshir, Osman &amp; Wilhelm. Byggd med semantisk HTML, BEM, Flexbox
+                och CSS Grid.</p>
         </div>
     </footer>
 </body>

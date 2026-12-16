@@ -1,7 +1,7 @@
 /* ==========================================================================
    1. CSS-VARIABLER (:root) – Samlar färger, avstånd och radier
    ========================================================================== */
-   :root {
+:root {
     --bakgrund: #f4f6f8;
     --kortbakgrund: #ffffff;
     --kortbakgrund-subtil: #fafafa;
@@ -21,7 +21,7 @@
 }
 
 /* ==========================================================================
-   2. GRUND, TYP0GRAFI & TILLGÄNGLIGHET
+   2. GRUND, TYPOGRAFI & TILLGÄNGLIGHET
    ========================================================================== */
 *,
 *::before,
@@ -167,6 +167,23 @@ textarea:focus-visible {
     padding: 1.5rem;
 }
 
+.team-card__figure {
+    margin: 0 0 var(--avstand-mellan);
+}
+
+.team-card__image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radie-liten);
+}
+
+.team-card__caption {
+    font-size: 0.8rem;
+    color: var(--textfarg-dämpad);
+    margin-top: 0.3rem;
+}
+
 .team-card__name {
     margin-bottom: 0.25rem;
 }
@@ -309,6 +326,23 @@ textarea:focus-visible {
     padding: 0.25rem 0.6rem;
     border-radius: var(--radie-liten);
     margin-bottom: var(--avstand-litet);
+}
+
+.project-card__figure {
+    margin: 0 0 var(--avstand-mellan);
+}
+
+.project-card__image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: var(--radie-liten);
+}
+
+.project-card__caption {
+    font-size: 0.8rem;
+    color: var(--textfarg-dämpad);
+    margin-top: 0.3rem;
 }
 
 .project-card__description {
@@ -519,6 +553,7 @@ textarea:focus-visible {
 
 /* Surfplatta (från 48rem / 768px) */
 @media (min-width: 48rem) {
+
     .team-grid,
     .skills-section__groups,
     .projects-section__grid,
@@ -530,6 +565,7 @@ textarea:focus-visible {
 
 /* Desktop (från 64rem / 1024px) */
 @media (min-width: 64rem) {
+
     .team-grid,
     .projects-section__grid {
         grid-template-columns: repeat(3, 1fr);
