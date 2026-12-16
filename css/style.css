@@ -167,23 +167,6 @@ textarea:focus-visible {
     padding: 1.5rem;
 }
 
-.team-card__figure {
-    margin: 0 0 var(--avstand-mellan);
-}
-
-.team-card__image {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    border-radius: var(--radie-liten);
-}
-
-.team-card__caption {
-    font-size: 0.8rem;
-    color: var(--textfarg-dämpad);
-    margin-top: 0.3rem;
-}
-
 .team-card__name {
     margin-bottom: 0.25rem;
 }
@@ -289,7 +272,7 @@ textarea:focus-visible {
 }
 
 /* ==========================================================================
-   8. PROJEKT (projekt.html – CSS Grid + BEM Modifier)
+   8. PROJEKT (projekt.html – CSS Grid + BEM Modifier + Bannerbild)
    ========================================================================== */
 .projects-section__intro {
     margin-bottom: var(--avstand-mellan);
