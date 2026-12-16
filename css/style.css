@@ -1,0 +1,537 @@
+/* ==========================================================================
+   1. CSS-VARIABLER (:root) – Samlar färger, avstånd och radier
+   ========================================================================== */
+   :root {
+    --bakgrund: #f4f6f8;
+    --kortbakgrund: #ffffff;
+    --kortbakgrund-subtil: #fafafa;
+    --textfarg: #222222;
+    --textfarg-dämpad: #555555;
+    --accentfarg: #254a73;
+    --accentfarg-mork: #193452;
+    --accent-ljus: #e6eef7;
+    --kantlinje: #d0d7de;
+
+    --avstand-litet: 0.5rem;
+    --avstand-mellan: 1rem;
+    --avstand-stort: 2rem;
+
+    --radie-liten: 4px;
+    --radie-mellan: 8px;
+}
+
+/* ==========================================================================
+   2. GRUND, TYP0GRAFI & TILLGÄNGLIGHET
+   ========================================================================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bakgrund);
+    color: var(--textfarg);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--accentfarg);
+    line-height: 1.25;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    font-weight: 700;
+}
+
+h2 {
+    font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+}
+
+p {
+    max-width: 65ch;
+}
+
+a {
+    color: var(--accentfarg);
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration-thickness: 2px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--accentfarg);
+    outline-offset: 3px;
+}
+
+/* ==========================================================================
+   3. FLEXIBEL CONTAINER
+   ========================================================================== */
+.container {
+    width: min(100% - 2rem, 70rem);
+    margin-inline: auto;
+}
+
+/* ==========================================================================
+   4. SIDHUVUD & NAVIGATION (FLEXBOX)
+   ========================================================================== */
+.site-header {
+    background-color: var(--kortbakgrund);
+    border-bottom: 1px solid var(--kantlinje);
+    padding-block: var(--avstand-mellan);
+}
+
+.main-nav__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--avstand-litet);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav__link {
+    display: inline-block;
+    padding: 0.7rem 1rem;
+    text-decoration: none;
+    color: var(--textfarg);
+    background-color: var(--bakgrund);
+    border-radius: var(--radie-liten);
+    font-weight: 600;
+}
+
+.main-nav__link:hover,
+.main-nav__link:focus {
+    background-color: var(--accent-ljus);
+    color: var(--accentfarg);
+}
+
+/* BEM Modifier för aktiv meny-sida */
+.main-nav__link--active {
+    background-color: var(--accentfarg);
+    color: var(--kortbakgrund);
+}
+
+.main-nav__link--active:hover {
+    background-color: var(--accentfarg-mork);
+    color: var(--kortbakgrund);
+}
+
+/* ==========================================================================
+   5. HUVUDINNEHÅLL & OM OSS (index.html)
+   ========================================================================== */
+.main-content {
+    padding-block: var(--avstand-stort);
+}
+
+.about-section__intro {
+    font-size: 1.15rem;
+    margin-bottom: var(--avstand-mellan);
+}
+
+.about-section__goal {
+    margin-bottom: var(--avstand-stort);
+}
+
+/* Team-kort i CSS Grid (Mobile First: 1 kolumn) */
+.team-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--avstand-mellan);
+    margin-bottom: var(--avstand-stort);
+}
+
+.team-card {
+    background-color: var(--kortbakgrund);
+    border: 1px solid var(--kantlinje);
+    border-radius: var(--radie-mellan);
+    padding: 1.5rem;
+}
+
+.team-card__name {
+    margin-bottom: 0.25rem;
+}
+
+.team-card__role {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--textfarg-dämpad);
+    margin-top: 0;
+    margin-bottom: var(--avstand-litet);
+}
+
+.team-card__bio {
+    margin-bottom: 0;
+}
+
+.about-section__button {
+    padding: 0.75rem 1.25rem;
+    background-color: var(--accentfarg);
+    color: var(--kortbakgrund);
+    border: none;
+    border-radius: var(--radie-liten);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.about-section__button:hover {
+    background-color: var(--accentfarg-mork);
+}
+
+.about-section__extra {
+    margin-top: var(--avstand-mellan);
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   6. SIDFOT
+   ========================================================================== */
+.site-footer {
+    border-top: 1px solid var(--kantlinje);
+    background-color: var(--kortbakgrund);
+    padding-block: 1.25rem;
+    margin-top: var(--avstand-stort);
+}
+
+.site-footer__text {
+    font-size: 0.9rem;
+    color: var(--textfarg-dämpad);
+    margin: 0;
+}
+
+/* ==========================================================================
+   7. KOMPETENSER (kompetenser.html – Flexbox filter + CSS Grid kort)
+   ========================================================================== */
+.skills-section__intro {
+    margin-bottom: var(--avstand-mellan);
+}
+
+.skills-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--avstand-litet);
+    margin: var(--avstand-mellan) 0;
+}
+
+.skills-filter__button {
+    padding: 0.7rem 1rem;
+    border: 1px solid var(--kantlinje);
+    background-color: var(--kortbakgrund);
+    color: var(--textfarg);
+    border-radius: var(--radie-liten);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.skills-filter__button--active {
+    background-color: var(--accentfarg);
+    color: var(--kortbakgrund);
+    border-color: var(--accentfarg);
+}
+
+.skills-section__groups {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--avstand-mellan);
+    margin-top: var(--avstand-mellan);
+}
+
+.skill-card {
+    border: 1px solid var(--kantlinje);
+    border-radius: var(--radie-mellan);
+    padding: 1.5rem;
+    background-color: var(--kortbakgrund);
+}
+
+.skill-card__list {
+    padding-left: 1.25rem;
+    margin: 0;
+}
+
+.skill-card__item {
+    margin-bottom: var(--avstand-litet);
+}
+
+/* ==========================================================================
+   8. PROJEKT (projekt.html – CSS Grid + BEM Modifier)
+   ========================================================================== */
+.projects-section__intro {
+    margin-bottom: var(--avstand-mellan);
+}
+
+.projects-section__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--avstand-mellan);
+    margin-top: var(--avstand-mellan);
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--kantlinje);
+    border-radius: var(--radie-mellan);
+    padding: 1.5rem;
+    background-color: var(--kortbakgrund);
+}
+
+/* BEM Modifier för utvalt projekt (Tass & Co) */
+.project-card--featured {
+    border: 2px solid var(--accentfarg);
+    background-color: var(--kortbakgrund-subtil);
+}
+
+.project-card__badge {
+    align-self: flex-start;
+    background-color: var(--accentfarg);
+    color: var(--kortbakgrund);
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.25rem 0.6rem;
+    border-radius: var(--radie-liten);
+    margin-bottom: var(--avstand-litet);
+}
+
+.project-card__description {
+    margin-bottom: var(--avstand-mellan);
+}
+
+.project-card__tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--avstand-litet);
+    list-style: none;
+    padding: 0;
+    margin: auto 0 var(--avstand-mellan);
+}
+
+.project-card__tech-item {
+    background-color: var(--accent-ljus);
+    color: var(--accentfarg);
+    padding: 0.25rem 0.65rem;
+    border-radius: var(--radie-liten);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.project-card__button {
+    align-self: flex-start;
+    padding: 0.65rem 1rem;
+    background-color: var(--accentfarg);
+    color: var(--kortbakgrund);
+    border: none;
+    border-radius: var(--radie-liten);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.project-card__button:hover {
+    background-color: var(--accentfarg-mork);
+}
+
+.project-card__details {
+    margin-top: 0.75rem;
+    margin-bottom: 0;
+    font-size: 0.95rem;
+    color: var(--textfarg-dämpad);
+}
+
+/* ==========================================================================
+   9. UTBILDNING OCH ERFARENHET (utbildning.html – CSS Grid)
+   ========================================================================== */
+.resume-section__intro {
+    margin-bottom: var(--avstand-mellan);
+}
+
+.resume-section__sort-button {
+    padding: 0.65rem 1rem;
+    margin: 0.5rem 0 var(--avstand-mellan);
+    background-color: var(--accentfarg);
+    color: var(--kortbakgrund);
+    border: none;
+    border-radius: var(--radie-liten);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.resume-section__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--avstand-stort);
+}
+
+.timeline-item {
+    border-left: 4px solid var(--accentfarg);
+    padding: 1rem 1.25rem;
+    margin-bottom: var(--avstand-mellan);
+    background-color: var(--kortbakgrund);
+    border-radius: 0 var(--radie-mellan) var(--radie-mellan) 0;
+}
+
+.timeline-item__title {
+    margin-bottom: 0.25rem;
+}
+
+.timeline-item__meta {
+    font-size: 0.9rem;
+    color: var(--textfarg-dämpad);
+    margin-top: 0;
+}
+
+.timeline-item__description {
+    margin-bottom: 0;
+}
+
+/* ==========================================================================
+   10. REFERENSER & KONTAKT (referenser.html + tack.php)
+   ========================================================================== */
+.references-section__list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--avstand-mellan);
+    margin-top: var(--avstand-mellan);
+}
+
+.reference-card {
+    border: 1px solid var(--kantlinje);
+    border-radius: var(--radie-mellan);
+    padding: 1.5rem;
+    background-color: var(--kortbakgrund);
+}
+
+.reference-card__author {
+    margin-bottom: 0.25rem;
+}
+
+.reference-card__role {
+    font-size: 0.9rem;
+    color: var(--textfarg-dämpad);
+    margin-top: 0;
+}
+
+.reference-card__quote {
+    margin: 0.75rem 0 0;
+    font-style: italic;
+}
+
+.contact-section {
+    margin-top: var(--avstand-stort);
+    padding-top: var(--avstand-stort);
+    border-top: 1px solid var(--kantlinje);
+}
+
+.contact-section__links {
+    margin: 0.4rem 0;
+}
+
+.contact-section__toggle {
+    padding: 0.65rem 1rem;
+    margin: var(--avstand-mellan) 0;
+    background-color: var(--kortbakgrund);
+    border: 1px solid var(--kantlinje);
+    border-radius: var(--radie-liten);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.contact-form {
+    background-color: var(--kortbakgrund);
+    border: 1px solid var(--kantlinje);
+    border-radius: var(--radie-mellan);
+    padding: 1.5rem;
+    max-width: 34rem;
+}
+
+.contact-form__group {
+    margin-bottom: var(--avstand-mellan);
+}
+
+.contact-form__label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 700;
+}
+
+.contact-form__input,
+.contact-form__select,
+.contact-form__textarea {
+    padding: 0.65rem;
+    width: 100%;
+    border: 1px solid var(--kantlinje);
+    border-radius: var(--radie-liten);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.contact-form__button {
+    padding: 0.75rem 1.25rem;
+    background-color: var(--accentfarg);
+    color: var(--kortbakgrund);
+    border: none;
+    border-radius: var(--radie-liten);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.contact-form__button:hover {
+    background-color: var(--accentfarg-mork);
+}
+
+.confirmation-section__summary {
+    background-color: var(--kortbakgrund);
+    border: 1px solid var(--kantlinje);
+    border-radius: var(--radie-mellan);
+    padding: 1.5rem;
+}
+
+.confirmation-section__term {
+    font-weight: 700;
+    margin-top: var(--avstand-litet);
+}
+
+.confirmation-section__data {
+    margin-left: 0;
+    margin-bottom: var(--avstand-litet);
+}
+
+/* ==========================================================================
+   11. RESPONSIVITET – MEDIA QUERIES (Mobile First)
+   ========================================================================== */
+
+/* Surfplatta (från 48rem / 768px) */
+@media (min-width: 48rem) {
+    .team-grid,
+    .skills-section__groups,
+    .projects-section__grid,
+    .resume-section__grid,
+    .references-section__list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop (från 64rem / 1024px) */
+@media (min-width: 64rem) {
+    .team-grid,
+    .projects-section__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

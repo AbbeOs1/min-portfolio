@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referenser och kontakt – Abshir, Osman &amp; Wilhelm</title>
+    <meta name="description"
+        content="Omdömen från handledare och lärare samt kontaktuppgifter och kontaktformulär för utvecklingsteamet Abshir, Osman och Wilhelm.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="main-nav" aria-label="Huvudmeny">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="index.html">Om oss</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="projekt.html">Projekt</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="utbildning.html">Utbildning och erfarenhet</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link main-nav__link--active" href="referenser.html"
+                            aria-current="page">Referenser</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#kontakt">Kontakt</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content container">
+        <section class="references-section" aria-labelledby="references-heading">
+            <h1 id="references-heading" class="references-section__title">Referenser</h1>
+            <p class="references-section__intro">
+                Här kan du läsa omdömen från handledare, lärare och samarbetspartners som vi har arbetat med under studier och projekt.
+            </p>
+
+            <div class="references-section__list">
+                <article class="reference-card" aria-labelledby="ref-1-author">
+                    <h2 id="ref-1-author" class="reference-card__author">Erik Lindqvist</h2>
+                    <p class="reference-card__role">IT-samordnare, Falu Kommun</p>
+                    <blockquote class="reference-card__quote">
+                        &ldquo;Teamet visar stort engagemang, noggrannhet och god samarbetsförmåga. De är snabba på att sätta sig in i nya system och tar stort ansvar för kvaliteten.&rdquo;
+                    </blockquote>
+                </article>
+
+                <article class="reference-card" aria-labelledby="ref-2-author">
+                    <h2 id="ref-2-author" class="reference-card__author">Maria Bergström</h2>
+                    <p class="reference-card__role">Universitetsadjunkt i webbutveckling, Högskolan Dalarna</p>
+                    <blockquote class="reference-card__quote">
+                        &ldquo;En välstrukturerad grupp med god förståelse för semantisk HTML, skalbar CSS enligt BEM, tillgänglighet och effektivt samarbete i Git.&rdquo;
+                    </blockquote>
+                </article>
+            </div>
+        </section>
+
+        <section id="kontakt" class="contact-section" aria-labelledby="contact-heading">
+            <h2 id="contact-heading" class="contact-section__title">Kontakta oss</h2>
+            <p class="contact-section__links">
+                E-post: <a class="contact-section__link"
+                    href="mailto:team.webbstudio@example.com">team.webbstudio@example.com</a>
+            </p>
+            <p class="contact-section__links">
+                GitHub: <a class="contact-section__link" href="https://github.com/AbbeOs1/min-portfolio" target="_blank"
+                    rel="noopener noreferrer">Abshir, Osman &amp; Wilhelm på GitHub</a>
+            </p>
+            <p class="contact-section__intro">
+                Vill du boka ett möte, ställa en fråga eller samarbeta kring ett projekt? Öppna kontaktformuläret nedan och skicka ett meddelande.
+            </p>
+
+            <!-- JS: Öppnar eller stänger kontaktformulärspanelen när användaren klickar på knappen -->
+            <button type="button" class="contact-section__toggle" data-js-action="toggle-contact"
+                data-info="contact-panel" aria-expanded="true" aria-controls="contact-panel">
+                Visa / dölj kontaktformulär
+            </button>
+
+            <div id="contact-panel" class="contact-section__panel" data-js-target="contact-panel">
+                <form class="contact-form" action="tack.php" method="post">
+                    <div class="contact-form__group">
+                        <label class="contact-form__label" for="sender-name">Ditt namn (obligatoriskt)</label>
+                        <input class="contact-form__input" type="text" id="sender-name" name="sender_name" required>
+                    </div>
+
+                    <div class="contact-form__group">
+                        <label class="contact-form__label" for="sender-email">Din e-postadress (obligatoriskt)</label>
+                        <input class="contact-form__input" type="email" id="sender-email" name="sender_email" required>
+                    </div>
+
+                    <div class="contact-form__group">
+                        <label class="contact-form__label" for="contact-subject">Vad gäller ärendet?</label>
+                        <select class="contact-form__select" id="contact-subject" name="subject">
+                            <option value="jobb">Jobberbjudande eller LIA / praktik</option>
+                            <option value="projekt">Förfrågan om webbutvecklingsprojekt</option>
+                            <option value="ovrigt">Övrig fråga</option>
+                        </select>
+                    </div>
+
+                    <div class="contact-form__group">
+                        <label class="contact-form__label" for="contact-message">Meddelande (obligatoriskt)</label>
+                        <textarea class="contact-form__textarea" id="contact-message" name="message" rows="5"
+                            required></textarea>
+                    </div>
+
+                    <button class="contact-form__button" type="submit">Skicka meddelande</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="site-footer__text">&copy; 2026 Abshir, Osman &amp; Wilhelm. Byggd med semantisk HTML, BEM, Flexbox och CSS Grid.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

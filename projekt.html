@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projekt – Abshir, Osman &amp; Wilhelm</title>
+    <meta name="description"
+        content="En redovisning av systemutvecklings- och webbprojekt som Abshir, Osman och Wilhelm har utvecklat tillsammans.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="main-nav" aria-label="Huvudmeny">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="index.html">Om oss</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link main-nav__link--active" href="projekt.html"
+                            aria-current="page">Projekt</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="utbildning.html">Utbildning och erfarenhet</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="referenser.html">Referenser</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="referenser.html#kontakt">Kontakt</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content container">
+        <section class="projects-section" aria-labelledby="projects-heading">
+            <h1 id="projects-heading" class="projects-section__title">Våra projekt</h1>
+            <p class="projects-section__intro">
+                Här är ett urval av de projekt vi har utvecklat under vår utbildning – från responsiva webbplatser till
+                fullständiga system med databaskoppling.
+            </p>
+
+            <div class="projects-section__grid">
+                <article class="project-card project-card--featured" aria-labelledby="proj-1-title">
+                    <span class="project-card__badge">Utvalt gruppprojekt</span>
+                    <h2 id="proj-1-title" class="project-card__title">Projekt 1 – Tass &amp; Co (Husdjursbutik)</h2>
+                    <p class="project-card__description">
+                        En responsiv webbplats för förmedling av husdjur (Golden Retriever-valp, Ragdoll-kattunge och
+                        Dvärgvädur) byggd med semantisk HTML5, CSS-variabler, Flexbox och CSS Grid.
+                    </p>
+                    <ul class="project-card__tech-list">
+                        <li class="project-card__tech-item">HTML5</li>
+                        <li class="project-card__tech-item">CSS Grid</li>
+                        <li class="project-card__tech-item">BEM</li>
+                    </ul>
+                    <button type="button" class="project-card__button" data-js-action="toggle-project-details"
+                        data-info="project-1">
+                        Visa tekniska detaljer
+                    </button>
+                    <p class="project-card__details" data-js-target="project-1-details" aria-live="polite"></p>
+                </article>
+
+                <article class="project-card" aria-labelledby="proj-2-title">
+                    <h2 id="proj-2-title" class="project-card__title">Projekt 2 – Studentportalen</h2>
+                    <p class="project-card__description">
+                        En överskådlig webbapplikation för studenter som samlar kursinformation, scheman och
+                        inlämningsuppgifter med tydlig visuell hierarki och interaktivitet.
+                    </p>
+                    <ul class="project-card__tech-list">
+                        <li class="project-card__tech-item">HTML5</li>
+                        <li class="project-card__tech-item">CSS3</li>
+                        <li class="project-card__tech-item">JavaScript</li>
+                    </ul>
+                    <button type="button" class="project-card__button" data-js-action="toggle-project-details"
+                        data-info="project-2">
+                        Visa tekniska detaljer
+                    </button>
+                    <p class="project-card__details" data-js-target="project-2-details" aria-live="polite"></p>
+                </article>
+
+                <article class="project-card" aria-labelledby="proj-3-title">
+                    <h2 id="proj-3-title" class="project-card__title">Projekt 3 – Lagerhanteringssystem</h2>
+                    <p class="project-card__description">
+                        Ett system för att hålla koll på produkter, lagersaldo och beställningar med stöd för att lägga
+                        till, ändra och ta bort artiklar i en databas.
+                    </p>
+                    <ul class="project-card__tech-list">
+                        <li class="project-card__tech-item">C#</li>
+                        <li class="project-card__tech-item">SQL</li>
+                    </ul>
+                    <button type="button" class="project-card__button" data-js-action="toggle-project-details"
+                        data-info="project-3">
+                        Visa tekniska detaljer
+                    </button>
+                    <p class="project-card__details" data-js-target="project-3-details" aria-live="polite"></p>
+                </article>
+
+                <article class="project-card" aria-labelledby="proj-4-title">
+                    <h2 id="proj-4-title" class="project-card__title">Projekt 4 – Bokningssystem</h2>
+                    <p class="project-card__description">
+                        Webbapplikation för tidsbokning åt en bilverkstad med kontohantering, inloggning,
+                        databaskoppling och validering av användardata.
+                    </p>
+                    <ul class="project-card__tech-list">
+                        <li class="project-card__tech-item">PHP</li>
+                        <li class="project-card__tech-item">PostgreSQL</li>
+                        <li class="project-card__tech-item">HTML &amp; CSS</li>
+                    </ul>
+                    <button type="button" class="project-card__button" data-js-action="toggle-project-details"
+                        data-info="project-4">
+                        Visa tekniska detaljer
+                    </button>
+                    <p class="project-card__details" data-js-target="project-4-details" aria-live="polite"></p>
+                </article>
+
+                <article class="project-card" aria-labelledby="proj-5-title">
+                    <h2 id="proj-5-title" class="project-card__title">Projekt 5 – E-handelssystem</h2>
+                    <p class="project-card__description">
+                        Större webbapplikation för e-handel med produktsökning, varukorg, orderhantering och fokus på
+                        säkerhet och databasstruktur.
+                    </p>
+                    <ul class="project-card__tech-list">
+                        <li class="project-card__tech-item">Fullstack</li>
+                        <li class="project-card__tech-item">Databas &amp; Säkerhet</li>
+                    </ul>
+                    <button type="button" class="project-card__button" data-js-action="toggle-project-details"
+                        data-info="project-5">
+                        Visa tekniska detaljer
+                    </button>
+                    <p class="project-card__details" data-js-target="project-5-details" aria-live="polite"></p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="site-footer__text">&copy; 2026 Abshir, Osman &amp; Wilhelm. Byggd med semantisk HTML, BEM, Flexbox
+                och CSS Grid.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
