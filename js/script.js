@@ -69,4 +69,50 @@
                   } else if (projectId === "project-4") {
                      target.textContent = "Byggd med PHP, PostgreSQL samt HTML och CSS.";
                   } else if (projectId === "project-5") {
-                     target.textContent = "Fullstack-projekt med fokus på databas
+                     target.textContent = "Fullstack-projekt med fokus på databas och säkerhet.";
+                  }
+                  this.textContent = "Dölj tekniska detaljer";
+               } else {
+                  target.textContent = "";
+                  this.textContent = "Visa tekniska detaljer";
+               }
+            }
+         });
+      }
+   
+      // 4. UTBILDNING & ERFARENHET (utbildning.html): Byt plats på översta och understa posten
+      const sortButton = document.querySelector('[data-js-action="sort-timeline"]');
+      const eduList = document.querySelector('[data-js-target="education-list"]');
+      const expList = document.querySelector('[data-js-target="experience-list"]');
+   
+      if (sortButton && eduList && expList) {
+         sortButton.addEventListener("click", function () {
+            const eduItems = eduList.querySelectorAll(".timeline-item");
+            const expItems = expList.querySelectorAll(".timeline-item");
+   
+            if (eduItems.length === 2) {
+               eduList.appendChild(eduItems[0]);
+            }
+            if (expItems.length === 2) {
+               expList.appendChild(expItems[0]);
+            }
+         });
+      }
+   
+      // 5. REFERENSER & KONTAKT (referenser.html): Visa / dölj kontaktformulär
+      const contactToggle = document.querySelector('[data-js-action="toggle-contact"]');
+      const contactPanel = document.querySelector('[data-js-target="contact-panel"]');
+   
+      if (contactToggle && contactPanel) {
+         contactToggle.addEventListener("click", function () {
+            if (contactPanel.style.display === "none") {
+               contactPanel.style.display = "block";
+               contactToggle.setAttribute("aria-expanded", "true");
+            } else {
+               contactPanel.style.display = "none";
+               contactToggle.setAttribute("aria-expanded", "false");
+            }
+         });
+      }
+   
+   })
