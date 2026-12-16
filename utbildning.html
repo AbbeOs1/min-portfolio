@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utbildning och erfarenhet – Abshir, Osman &amp; Wilhelm</title>
+    <meta name="description"
+        content="Utbildningsbakgrund och erfarenhet för utvecklingsteamet Abshir, Osman och Wilhelm inom systemutveckling, webbutveckling och samarbete.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="main-nav" aria-label="Huvudmeny">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="index.html">Om oss</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="projekt.html">Projekt</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link main-nav__link--active" href="utbildning.html"
+                            aria-current="page">Utbildning och erfarenhet</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="referenser.html">Referenser</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="referenser.html#kontakt">Kontakt</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content container">
+        <section class="resume-section" aria-labelledby="resume-heading">
+            <h1 id="resume-heading" class="resume-section__title">Utbildning och erfarenhet</h1>
+            <p class="resume-section__intro">
+                Här presenteras vår gemensamma studiebakgrund samt tidigare erfarenheter som har format vårt sätt att samarbeta i team och lösa tekniska problem.
+            </p>
+
+            <!-- JS: Växlar ordning (nyast först / äldst först) i tidslinjen vid klick -->
+            <button type="button" class="resume-section__sort-button" data-js-action="sort-timeline"
+                data-info="chronological">
+                Ändra sorteringsordning
+            </button>
+
+            <div class="resume-section__grid">
+                <section class="resume-section__group" aria-labelledby="education-heading" data-js-target="education-list">
+                    <h2 id="education-heading" class="resume-section__subtitle">Utbildning</h2>
+
+                    <article class="timeline-item" aria-labelledby="edu-1">
+                        <h3 id="edu-1" class="timeline-item__title">Systemutvecklingsprogrammet, 180 hp</h3>
+                        <p class="timeline-item__meta">Högskolan Dalarna | September 2025 – Pågående</p>
+                        <p class="timeline-item__description">
+                            Gemensamma studier med fokus på webbutveckling (HTML5, CSS3, BEM, responsiv design), objektorienterad programmering, databaser samt agila arbetsmetoder i Git.
+                        </p>
+                    </article>
+
+                    <article class="timeline-item" aria-labelledby="edu-2">
+                        <h3 id="edu-2" class="timeline-item__title">Gymnasial fördjupning inom teknik &amp; IT</h3>
+                        <p class="timeline-item__meta">Teknik- och samhällsprogram | Avslutad 2025</p>
+                        <p class="timeline-item__description">
+                            Grundläggande kunskaper inom programmering, webbutveckling, nätverksteknik och digitalt skapande.
+                        </p>
+                    </article>
+                </section>
+
+                <section class="resume-section__group" aria-labelledby="experience-heading"
+                    data-js-target="experience-list">
+                    <h2 id="experience-heading" class="resume-section__subtitle">Erfarenhet &amp; Teamarbete</h2>
+
+                    <article class="timeline-item" aria-labelledby="exp-1">
+                        <h3 id="exp-1" class="timeline-item__title">Agil projektutveckling i grupp</h3>
+                        <p class="timeline-item__meta">Abshir, Osman &amp; Wilhelm | 2025 – 2026</p>
+                        <p class="timeline-item__description">
+                            Planering med Kanban i GitHub Projects, parprogrammering, versionshantering med branches/commits samt tillgänglighetstestning i DevTools.
+                        </p>
+                    </article>
+
+                    <article class="timeline-item" aria-labelledby="exp-2">
+                        <h3 id="exp-2" class="timeline-item__title">IT-support, service och kundbemötande</h3>
+                        <p class="timeline-item__meta">Tidigare arbetslivserfarenheter | 2023 – 2025</p>
+                        <p class="timeline-item__description">
+                            Felsökning, användarstöd och service i snabbrörliga miljöer med fokus på tydlig kommunikation och ansvarstagande.
+                        </p>
+                    </article>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="site-footer__text">&copy; 2026 Abshir, Osman &amp; Wilhelm. Byggd med semantisk HTML, BEM, Flexbox och CSS Grid.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

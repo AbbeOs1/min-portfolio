@@ -1,61 +1,93 @@
 <!DOCTYPE html>
 <html lang="sv">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tass &amp; Co – Köp husdjur / Varor </title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om oss – Team Webbstudio (Abshir, Osman &amp; Wilhelm)</title>
+    <meta name="description"
+        content="Gemensam digital portfolio för utvecklingsteamet Abshir, Osman och Wilhelm – webbutveckling med fokus på semantisk HTML, BEM, tillgänglighet och responsiv CSS.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <h1>Tass &amp; Co – Husdjur till salu</h1>
-    <p class="intro">Välkommen! Här kan du hitta din nya bästa vän bland våra trygga och kärleksfulla husdjur.</p>
-    <nav aria-label="Huvudnavigering">
-      <ul class="nav-lista">
-        <li><a href="#om-oss">Om oss</a></li>
-        <li><a href="#husdjur">Djur till salu</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
-      </ul>
-    </nav>
-  </header>
+    <header class="site-header">
+        <div class="container">
+            <nav class="main-nav" aria-label="Huvudmeny">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a class="main-nav__link main-nav__link--active" href="index.html" aria-current="page">Om oss</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="projekt.html">Projekt</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="utbildning.html">Utbildning och erfarenhet</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="referenser.html">Referenser</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="referenser.html#kontakt">Kontakt</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-  <main>
-    <section id="om-oss">
-      <h2>Om oss</h2>
-      <p>Vi förmedlar friska, veterinärbesiktigade och sociala husdjur till kärleksfulla hem i hela Sverige.</p>
-    </section>
+    <main class="main-content container">
+        <section class="about-section" aria-labelledby="about-heading">
+            <h1 id="about-heading" class="about-section__title">Om oss – Team Webbstudio</h1>
+            <p class="about-section__intro">
+                Hej! Vi är <strong>Abshir, Osman och Wilhelm</strong> – tre systemutvecklarstudenter som tillsammans bygger strukturerade, tillgängliga och responsiva webbapplikationer med modern HTML, CSS och JavaScript.
+            </p>
+            <p class="about-section__goal">
+                Vårt gemensamma mål är att skapa hållbar frontend-arkitektur enligt BEM, god tillgänglighet enligt WCAG samt att arbeta agilt i team med Git och Kanban.
+            </p>
 
-    <section id="husdjur">
-      <h2>Djur till salu</h2>
-      <div class="projekt-grid">
-        <article class="projektkort">
-          <h3>Golden Retriever-valp – 15 000 kr</h3>
-          <p>8 veckor gammal, vaccinerad, chipmärkt och redo för ett aktivt hem.</p>
-          <a href="#kontakt">Köp / Boka visning</a>
-        </article>
+            <div class="team-grid">
+                <article class="team-card" aria-labelledby="member-abshir">
+                    <h2 id="member-abshir" class="team-card__name">Abshir</h2>
+                    <p class="team-card__role">Layout &amp; CSS-arkitektur</p>
+                    <p class="team-card__bio">
+                        Ansvarar för sidstruktur med Flexbox och CSS Grid, Mobile First-design samt skalbar namngivning enligt BEM.
+                    </p>
+                </article>
 
-        <article class="projektkort">
-          <h3>Ragdoll-kattunge – 9 500 kr</h3>
-          <p>12 veckor gammal, rumsren och van vid både barn och andra katter.</p>
-          <a href="#kontakt">Köp / Boka visning</a>
-        </article>
+                <article class="team-card" aria-labelledby="member-osman">
+                    <h2 id="member-osman" class="team-card__name">Osman</h2>
+                    <p class="team-card__role">Visuell design &amp; Tillgänglighet</p>
+                    <p class="team-card__bio">
+                        Fokuserar på färgpalett, kontrast, responsiv typografi med clamp(), bildhantering samt systematiska tester i DevTools.
+                    </p>
+                </article>
 
-        <article class="projektkort">
-          <h3>Dvärgvädur (Kanin) – 800 kr</h3>
-          <p>Lugn och nyfiken liten kanin som älskar färskt hö och att hoppa fritt.</p>
-          <a href="#kontakt">Köp / Boka visning</a>
-        </article>
-      </div>
-    </section>
+                <article class="team-card" aria-labelledby="member-wilhelm">
+                    <h2 id="member-wilhelm" class="team-card__name">Wilhelm</h2>
+                    <p class="team-card__role">Semantisk HTML, Formulär &amp; Git</p>
+                    <p class="team-card__bio">
+                        Arbetar med semantiska HTML5-element, tillgängliga formulär, interaktivitet och versionshantering i Git.
+                    </p>
+                </article>
+            </div>
 
-    <section id="kontakt">
-      <h2>Kontakt</h2>
-      <p>Vill du köpa ett husdjur eller boka en träff? Mejla oss på kop@tassochco.example.com.</p>
-    </section>
-  </main>
+            <!-- JS: Visar eller döljer extra bakgrundsinformation om teamet vid klick -->
+            <button type="button" class="about-section__button" data-js-action="toggle-bio" data-info="extra-info">
+                Läs mer om vårt arbetssätt
+            </button>
+            <p class="about-section__extra" data-js-target="bio-details" aria-live="polite"></p>
+        </section>
+    </main>
 
-  <footer>
-    <p>Tass &amp; Co – Din djurbutik på nätet.</p>
-  </footer>
+    <footer class="site-footer">
+        <div class="container">
+            <p class="site-footer__text">&copy; 2026 Abshir, Osman &amp; Wilhelm. Byggd med semantisk HTML, BEM, Flexbox och CSS Grid.</p>
+        </div>
+    </footer>
 </body>
+
 </html>

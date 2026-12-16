@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kompetenser – Abshir, Osman &amp; Wilhelm</title>
+    <meta name="description"
+        content="En redovisning av tekniska kompetenser, programmeringsspråk och agila arbetsmetoder som Abshir, Osman och Wilhelm behärskar.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="main-nav" aria-label="Huvudmeny">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="index.html">Om oss</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link main-nav__link--active" href="kompetenser.html"
+                            aria-current="page">Kompetenser</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="projekt.html">Projekt</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="utbildning.html">Utbildning och erfarenhet</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="referenser.html">Referenser</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="referenser.html#kontakt">Kontakt</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content container">
+        <section class="skills-section" aria-labelledby="skills-heading">
+            <h1 id="skills-heading" class="skills-section__title">Våra kompetenser</h1>
+            <p class="skills-section__intro">
+                Här presenteras våra samlade tekniska kunskaper inom webbutveckling, programmering, databaser och agila arbetsmetoder.
+            </p>
+
+            <!-- JS: Filtrerar kompetenskorten utifrån vald kategori när användaren klickar på en knapp -->
+            <div class="skills-filter" role="group" aria-label="Filtrera kompetenser">
+                <button type="button" class="skills-filter__button skills-filter__button--active"
+                    data-js-action="filter-skills" data-info="all">
+                    Alla kompetenser
+                </button>
+                <button type="button" class="skills-filter__button" data-js-action="filter-skills"
+                    data-info="programming">
+                    Webbutveckling &amp; Programmering
+                </button>
+                <button type="button" class="skills-filter__button" data-js-action="filter-skills" data-info="methods">
+                    Systemutveckling &amp; Metodik
+                </button>
+            </div>
+
+            <div class="skills-section__groups" data-js-target="skills-list">
+                <article class="skill-card" aria-labelledby="prog-heading">
+                    <h2 id="prog-heading" class="skill-card__title">Webbutveckling, programmering och databaser</h2>
+                    <ul class="skill-card__list">
+                        <li class="skill-card__item">Semantisk HTML5 och modern CSS3 (BEM, Flexbox, CSS Grid och Mobile First).</li>
+                        <li class="skill-card__item">Grundläggande programmering i JavaScript, PHP, C#, Python, Java och C++.</li>
+                        <li class="skill-card__item">Hantering av relationsdatabaser som SQL och PostgreSQL.</li>
+                        <li class="skill-card__item">Förståelse för objektorienterad programmering (OOP) och separation of concerns.</li>
+                    </ul>
+                </article>
+
+                <article class="skill-card" aria-labelledby="methods-heading">
+                    <h2 id="methods-heading" class="skill-card__title">Systemutveckling och arbetssätt</h2>
+                    <ul class="skill-card__list">
+                        <li class="skill-card__item">Versionshantering och kodgranskning i grupp med Git och GitHub.</li>
+                        <li class="skill-card__item">Agila arbetsmetoder med Scrum och Kanban i GitHub Projects.</li>
+                        <li class="skill-card__item">Tillgänglighetsanpassning (WCAG), kontrastkontroll och felsökning i DevTools.</li>
+                        <li class="skill-card__item">Grundläggande kunskaper inom kravhantering, systemdesign och systemanalys.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="site-footer__text">&copy; 2026 Abshir, Osman &amp; Wilhelm. Byggd med semantisk HTML, BEM, Flexbox och CSS Grid.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
